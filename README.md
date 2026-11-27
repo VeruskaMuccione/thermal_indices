@@ -187,7 +187,7 @@ a separate sensitivity analysis.
 - **Urban stations:** only `NABZUE` and `NABLAU` are urban in the open CH2025 data. MeteoSwiss
   stations inside cities (e.g. Zürich-Fluntern) are sited in open, vegetated locations.
 - **ERA5 grid cells** are ~28 km wide: nearby stations map to the same cell, and cells near large
-  lakes give unrepresentative radiant offsets.
+  water bodies give unrepresentative radiant offsets --> so the set up of another similar station will reduce      the effect
 - **Not represented:** lateral radiation from building façades, night-time and multi-day heat
   accumulation in the physiological levels, cold stress, dehydration, and population groups
   other than young and older adults.
@@ -196,8 +196,6 @@ a separate sensitivity analysis.
 
 ## References
 
-- Ainsworth, B. E. et al. (2011). 2011 Compendium of Physical Activities. *Medicine & Science in Sports & Exercise*, 43(8), 1575–1581.
-- Chew, L. W., & Norford, L. K. (2018). Pedestrian-level wind speed enhancement in urban street canyons with void decks. *Building and Environment*, 146, 64–76.
 - Di Napoli, C., Hogan, R. J., & Pappenberger, F. (2020). Mean radiant temperature from global-scale numerical weather prediction models. *International Journal of Biometeorology*, 64, 1233–1245.
 - Kwakkel, J. H. (2017). The Exploratory Modeling Workbench. *Environmental Modelling & Software*, 96, 239–250.
 - MeteoSwiss & ETH Zürich (2025). *Climate CH2025 – Daily Datasets*. doi:10.18751/climate/scenarios/ch2025/data/1.0/
